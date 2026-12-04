@@ -35,5 +35,5 @@ npm run test:unit
 
 ## Licensing & Attribution
 
-- **Source Code:** Licensed under the [MIT License](LICENSE).
+- **Original Project Content (Code, Visualizations, Text & Compilation):** Licensed under [CC BY-NC 4.0](LICENSE) (Creative Commons Attribution-NonCommercial 4.0 International).
 - **Bundled Datasets (`public/data/`):** Derived from U.S. Federal Public Domain, MIT, BSD-2-Clause, CC BY 4.0, ODbL 1.0 (OpenStreetMap), and academic/non-commercial sources. Please read [`DATA_LICENSES.md`](DATA_LICENSES.md) for required attributions, legal disclaimers, and non-commercial research terms before redistributing.

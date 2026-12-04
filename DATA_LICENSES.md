@@ -1,6 +1,6 @@
 # Data Sources, Attributions & License Notices
 
-The application source code in this repository is licensed under the [MIT License](LICENSE). The pre-processed datasets bundled in `public/data/` incorporate open, academic, and U.S. government public-domain sources. Every third-party dataset retains its original license and terms, detailed below.
+All original application code, visualizations, compiled data schemas, and documentation in this repository are licensed under [CC BY-NC 4.0](LICENSE) (Attribution-NonCommercial 4.0 International). The pre-processed third-party datasets bundled in `public/data/` incorporate open, academic, and U.S. government public-domain sources; every third-party dataset retains its original license and terms, detailed below.
 
 > **Non-Commercial & Academic Notice:** This web application is published strictly for academic research and educational exploration. Certain included sources (such as County Health Rankings & Roadmaps) permit personal, educational, research, and non-profit reuse and restrict commercial use without prior permission.
 

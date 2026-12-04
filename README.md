@@ -1,5 +1,7 @@
 # US Politics & AI — Interactive Data & Econometric Explorer
 
+**Live App:** [https://hidd123enna44me.github.io/US-politics-and-AI/](https://hidd123enna44me.github.io/US-politics-and-AI/)
+
 An interactive geospatial visualization and live regression workbench exploring the relationship between **AI data center infrastructure**, **AI software adoption**, **demographics/energy costs**, and **U.S. elections (2020–2026)** across **3,142 counties**, **51 states**, **11 ISO/RTO grid regions**, and **924 CBSAs**.
 
 ---

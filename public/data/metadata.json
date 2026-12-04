@@ -1,0 +1,192 @@
+{
+  "generatedAt": "2026-11-19",
+  "countyCount": 3142,
+  "stateCount": 51,
+  "cbsaCount": 924,
+  "powerCounties": 452,
+  "totalMw": 194951.0,
+  "operatingMw": 41496.9,
+  "constructionMw": 22593.7,
+  "plannedMw": 130860.5,
+  "atlasProjectCount": 466,
+  "im3CampusCount": 135,
+  "im3BuildingCount": 1239,
+  "im3PointCount": 105,
+  "ballotMeasureCount": 17,
+  "coverage": {
+    "h26": 2002,
+    "s26": 1840,
+    "g26": 1230,
+    "b26": 2200,
+    "h22": 3095,
+    "p24": 3111,
+    "p20": 3112,
+    "sh2226": 1802,
+    "sh2426": 2100,
+    "sh2024": 3111,
+    "vap": 3142,
+    "medAge": 3142,
+    "pct65": 3142,
+    "intlMig": 3142,
+    "natChg": 3142,
+    "gqPct": 3142,
+    "childPov": 3141,
+    "areaSqMi": 3142,
+    "popDens": 3142,
+    "rucc": 3142,
+    "urbanClass": 3142,
+    "cbsaCode": 1843,
+    "cbsaTitle": 1843,
+    "cbsaType": 1843,
+    "censusDiv": 3142,
+    "baCode": 3111,
+    "baName": 3111,
+    "nerc": 3111,
+    "utilName": 3111,
+    "nearestDcKm": 3142,
+    "mwPlanShare": 452,
+    "mwOpShare": 452,
+    "pipeRatio": 452,
+    "turn20": 3112,
+    "turn22": 3095,
+    "turn24": 3111,
+    "turn26": 2200,
+    "turnChg2024": 3111,
+    "turnChg2226": 1986,
+    "margin24": 3111,
+    "margin26": 2200,
+    "comp24": 3111,
+    "splitHS26": 1530,
+    "splitHG26": 1223,
+    "splitH22P20": 2839,
+    "elecRes": 3142,
+    "elecInd": 3142,
+    "elecResChg": 3142,
+    "elecLoadChg": 3142,
+    "co2Rate": 3142,
+    "renPct": 3142,
+    "droughtD1": 3142,
+    "aiUserPct": 3142,
+    "claudeIdx": 3142,
+    "claudeWorkPct": 3142,
+    "btosAiBizPct": 3142,
+    "btosGenAiPct": 3142,
+    "pctBach": 3142,
+    "pctSomeColl": 3142,
+    "pct18_24": 3141,
+    "pct25_44": 3141,
+    "pctBroadband": 3142,
+    "unemp23": 3142
+  },
+  "gridRegions": [
+    "CAISO",
+    "ERCOT",
+    "FRCC (Florida)",
+    "ISO-NE",
+    "MISO",
+    "NYISO",
+    "PJM",
+    "SERC / Southeast",
+    "SPP",
+    "WECC / West"
+  ],
+  "topOperators": [
+    "Amazon Web Services",
+    "Google",
+    "Digital Realty",
+    "Equinix",
+    "Meta",
+    "Microsoft",
+    "Flexential",
+    "Quality Technology Services",
+    "TierPoint",
+    "CyrusOne",
+    "Equinix, Inc.",
+    "DataBank",
+    "CoreSite",
+    "NTT",
+    "Lumen Technologies",
+    "Centersquare",
+    "EdgeConneX",
+    "Switch",
+    "Meta Platforms",
+    "NTT Global Data Centers",
+    "Iron Mountain",
+    "365 Data Centers",
+    "Stack Infrastructure",
+    "Csquare",
+    "Sabey Data Centers"
+  ],
+  "externalSources": {
+    "pnnl_ba": {
+      "url": "https://raw.githubusercontent.com/IMMM-SFA/electricity_entity_boundaries/master/Output_Files/2018/electricity_entity_mapping_2018_with_Manual_Corrections.csv",
+      "cachedFile": "data/01_raw/external/pnnl_electricity_entity_mapping_2018.csv",
+      "status": "cached"
+    },
+    "census_agesex_2023": {
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/counties/asrh/cc-est2023-agesex-all.csv",
+      "cachedFile": "data/01_raw/external/cc-est2023-agesex-all.csv",
+      "status": "cached"
+    },
+    "census_gazetteer_2024": {
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+      "cachedFile": "data/01_raw/external/2024_Gaz_counties_national.zip",
+      "status": "cached"
+    },
+    "omb_cbsa_2023": {
+      "url": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx",
+      "cachedFile": "data/01_raw/external/list1_2023.xlsx",
+      "status": "cached"
+    },
+    "usda_rucc_2023": {
+      "url": "https://ers.usda.gov/sites/default/files/_laserfiche/DataFiles/53251/Ruralurbancontinuumcodes2023.csv",
+      "cachedFile": "data/01_raw/external/Ruralurbancontinuumcodes2023.csv",
+      "status": "cached"
+    },
+    "eia_861m": {
+      "url": "https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx",
+      "cachedFile": "data/01_raw/external/eia861m_sales_revenue.xlsx",
+      "status": "cached"
+    },
+    "epa_egrid_2023": {
+      "url": "https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx",
+      "cachedFile": "data/01_raw/external/egrid2023_data_rev2.xlsx",
+      "status": "cached"
+    },
+    "usdm_drought_2024_2025": {
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi={ST}&startdate=1/1/2024&enddate=12/31/2025&statisticsType=1",
+      "cachedFile": "data/01_raw/external/usdm_county_2024_2025.json",
+      "status": "cached"
+    },
+    "microsoftAiDiffusion2026Q1": {
+      "url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/US/County_AI_User_Share_2026Q1.csv",
+      "cachedFile": "data/01_raw/ai_usage/ms_county_ai_2026Q1.csv",
+      "status": "ok"
+    },
+    "anthropicEconomicIndex2026Q2": {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/tree/main/release_2026_06_26",
+      "cachedFile": "data/01_raw/ai_usage/anthropic_aei_claude_2026_06.csv",
+      "status": "ok"
+    },
+    "censusBtosState2026": {
+      "url": "https://www.census.gov/hfp/btos/downloads/State.xlsx",
+      "cachedFile": "data/01_raw/ai_usage/census_btos_state.xlsx",
+      "status": "ok"
+    },
+    "usda_education_2023": {
+      "url": "https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/",
+      "cachedFile": "data/01_raw/external/usda_education_2023.csv",
+      "status": "cached"
+    },
+    "usda_unemployment_2023": {
+      "url": "https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/",
+      "cachedFile": "data/01_raw/external/usda_unemployment_2023.csv",
+      "status": "cached"
+    },
+    "chr_analytic_2025": {
+      "url": "https://www.countyhealthrankings.org/sites/default/files/media/document/analytic_data2025.csv",
+      "cachedFile": "data/01_raw/external/chr_analytic_2025.csv",
+      "status": "cached"
+    }
+  }
+}
